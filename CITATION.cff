@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "preinstall-gate"
+abstract: "Local app to inspect an AI tool, skill or MCP server before installing it: source analysis, gated trial runs, plus reusable model-gateway and project-memory modules."
+type: software
+authors:
+  - name: "Kemal (KarıncaAI)"
+license: Apache-2.0
+repository-code: "https://github.com/KemalG-u/preinstall-gate"
+url: "https://github.com/KemalG-u/preinstall-gate"
+keywords:
+  - ai-tools
+  - mcp
+  - agent-skills
+  - security
+  - pre-install
+  - analysis
